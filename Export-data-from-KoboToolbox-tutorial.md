@@ -7,10 +7,12 @@ The questionnaire form for contact tracing includes 11 rosters (repeating groups
 There is a roster within another roster. It is called nested repeat. For example: In the contact tracing section. Firstly, we find all the locations where the case has been during the period that needs to be investigated. At each location, we need to find all of the contacts. We can click the first “+” button to add contacts and the second “+” button to add more locations. It means the roster contacts within the roster location.
 </p>
 
-<p align="center">![location](https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/7672c34d-c2ff-4e39-9294-e6770b159d0a)</p>
+<p align="center">
+<img width="800" alt="location" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/7672c34d-c2ff-4e39-9294-e6770b159d0a"
+</p>
 
 <p align="center">
-![contact](https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/2ea508ad-8392-47ef-a52e-b2deb80b501d)
+<img width="800" alt="contact" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/2ea508ad-8392-47ef-a52e-b2deb80b501d"
 </p>
 
 <p align="justify">
