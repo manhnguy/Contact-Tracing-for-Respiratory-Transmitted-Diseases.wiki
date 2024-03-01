@@ -25,8 +25,14 @@ __Step 1:__ Get API from KoboToolbox with function <em>kobotools_api</em>
 library(KoboconnectR)
 kobotools_api(url="kf.kobotoolbox.org", simplified=T, uname="your user name", pwd="your password")
 ```
+<p align="justify">
 The result will give a table as below. Each row is each project you have in KoboToolbox. Column asset is the API to download data from the project appropriately
- 
+</p>
+
+<p align="center"> 
+<img width="1200" alt="api" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/a8f75af0-7d1d-4fe7-b70d-8aae5efe4fd3"
+</p>
+
 ![](api.png){align=center}
 
 __Step 2:__ Use function kobo_xls_dl to download data to R with the API got from above.   
