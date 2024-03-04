@@ -16,7 +16,7 @@ There is a roster within another roster. It is called nested repeat. For example
 </p>
 
 <p align="justify">
-In this tutorial, the KoboconnectR package will be used to download data. The values in the data set downloaded from this package will be in character type only. Another package can download data and keep the same format as it is in KoboToolbox is under development and will come soon.
+In this tutorial, <a href="https://asitav-sen.github.io/KoboconnectR/" title="Title"> KoboconnectR </a> package will be used to download data. The values in the data set downloaded from this package will be in character type only. Another package can download data and keep the same format as it is in KoboToolbox is under development and will come soon.
 </p>
  
 ## Download data
@@ -33,8 +33,6 @@ The result will give a table as below. Each row is each project you have in Kobo
 <img width="1200" alt="api" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/a8f75af0-7d1d-4fe7-b70d-8aae5efe4fd3"
 </p>
 
-![](api.png){align=center}
-
 __Step 2:__ Use function kobo_xls_dl to download data to R with the API got from above.   
 ```{r, eval = F}
 df <- kobo_xls_dl(url="kf.kobotoolbox.org", uname = "your user name", pwd = "your password",
@@ -42,7 +40,9 @@ df <- kobo_xls_dl(url="kf.kobotoolbox.org", uname = "your user name", pwd = "you
 ```
 df will be a list of 12 elements. The first element is the main spread sheet, the other 11 elements are 11 rosters in the form.
 
-![](list.png){align=center}
+<p align="center"> 
+<img width="680" alt="Screenshot 2024-02-28 at 4 45 36 PM" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/2d0377b6-3e54-47f1-a416-4a71db5e49db">
+</p>
 
 ```{r, include=F}
 df <- readRDS("df.rds") #An example data
@@ -53,11 +53,15 @@ glimpse(df["main"])
 glimpse(df["location_list"])
 glimpse(df["contacts_list"])
 ```
-
-
 In order to understand, how data is stored we can visualize the schema and relationship between elements(tables)
-![](data_structure.png){align=center}
-Read more about KoboToolbox [here](https://support.kobotoolbox.org/group_repeat.html) and about KoboconnectR package [here](https://github.com/asitav-sen/KoboconnectR)
+
+<p align="center"> 
+<img width="665" alt="Screenshot 2024-02-28 at 4 31 08 PM" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/86e61c10-3bb6-4eef-ab44-7edae832d47c">
+</p>
+
+<p align="justify"> 
+Please visit <a href="https://support.kobotoolbox.org/group_repeat.html" title="Title"> KoboToolbox </a> and <a href="https://asitav-sen.github.io/KoboconnectR/" title="Title"> KoboconnectR </a> for more information.
+</p>
 
 ## Transform data for the app
 In this tutorial, I will manipulate and join the tables to make the data ready for the app.
@@ -71,7 +75,9 @@ main <- df[["main"]]%>%
   unite("address", No:Province_City, sep = ", ", remove =F, na.rm = TRUE)%>% #unite columns to get full address column
   tidygeocoder::geocode(address, method = 'arcgis', lat = lat , lon = lon) # get longitude and latitude from the address
 ```
-![](address.png){align=center}
+<p align="center"> 
+<img width="1200" alt="address" src="https://github.com/manhnguy/Contact-Tracing-for-Respiratory-Transmitted-Diseases/assets/87962720/d73d0246-76ac-4404-9b83-e79969475c8d">
+</p>
 
 __Step 2:__ Manipulate symptom table to wide format
 ```{r}
