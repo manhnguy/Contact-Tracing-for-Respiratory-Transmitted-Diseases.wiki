@@ -1,1 +1,1 @@
-In this wiki, We will have data dictionary for data collected from the questionnaires and manual how to use the questionnaire. 
+In this wiki page, we will provide more details on how to use the questionnaire, the structure of the data collected from it, and a tutorial on downloading and reading data directly from KoboToolbox using the KoboconnectR package.
